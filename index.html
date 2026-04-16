@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAISON NOIR — Haute Couture</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <span class="loader__letter">M</span>
+      <span class="loader__letter">A</span>
+      <span class="loader__letter">I</span>
+      <span class="loader__letter">S</span>
+      <span class="loader__letter">O</span>
+      <span class="loader__letter">N</span>
+      <span class="loader__spacer">&nbsp;</span>
+      <span class="loader__letter">N</span>
+      <span class="loader__letter">O</span>
+      <span class="loader__letter">I</span>
+      <span class="loader__letter">R</span>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">MAISON NOIR</div>
+    <div class="nav__links">
+      <a href="#collection">Collection</a>
+      <a href="#editorial">Éditorial</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#about">Maison</a>
+    </div>
+    <div class="nav__actions">
+      <button class="nav__search" aria-label="Rechercher">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <button class="nav__bag" aria-label="Sac">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="nav__bag-count">0</span>
+      </button>
+      <button class="nav__menu-btn" id="menu-btn" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu__inner">
+      <a href="#collection" class="mobile-menu__link">Collection</a>
+      <a href="#editorial" class="mobile-menu__link">Éditorial</a>
+      <a href="#atelier" class="mobile-menu__link">Atelier</a>
+      <a href="#about" class="mobile-menu__link">Maison</a>
+      <div class="mobile-menu__bottom">
+        <span>Paris · Los Angeles · Milan</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__noise"></div>
+      <div class="hero__gradient"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__season">Printemps — Été 2026</p>
+      <h1 class="hero__title">
+        <span class="hero__title-line line-1">L'ART</span>
+        <span class="hero__title-line line-2">DE LA</span>
+        <span class="hero__title-line line-3">RÉVOLTE</span>
+      </h1>
+      <p class="hero__sub">Où la couture rencontre le chaos</p>
+      <div class="hero__cta">
+        <a href="#collection" class="btn btn--primary">Découvrir la Collection</a>
+        <a href="#editorial" class="btn btn--ghost">Éditorial</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Défiler</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+    <div class="hero__marquee-wrap">
+      <div class="hero__marquee">
+        <span>HAUTE COUTURE &nbsp;·&nbsp; SAVOIR-FAIRE &nbsp;·&nbsp; PARIS &nbsp;·&nbsp; BESPOKE &nbsp;·&nbsp; MAISON NOIR &nbsp;·&nbsp; SS26 &nbsp;·&nbsp; HAUTE COUTURE &nbsp;·&nbsp; SAVOIR-FAIRE &nbsp;·&nbsp; PARIS &nbsp;·&nbsp; BESPOKE &nbsp;·&nbsp; MAISON NOIR &nbsp;·&nbsp; SS26 &nbsp;·&nbsp;</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section class="collection" id="collection">
+    <div class="section-header">
+      <p class="section-header__eyebrow">Nouvelle Collection</p>
+      <h2 class="section-header__title">LA COLLECTION</h2>
+    </div>
+    <div class="collection__grid">
+      <article class="product-card" data-index="01">
+        <div class="product-card__img-wrap">
+          <div class="product-card__img product-card__img--1"></div>
+          <div class="product-card__overlay">
+            <button class="product-card__quick-add">Ajouter au Sac</button>
+          </div>
+          <span class="product-card__tag">Nouveauté</span>
+        </div>
+        <div class="product-card__info">
+          <span class="product-card__num">01</span>
+          <div>
+            <h3 class="product-card__name">Veste Militaire Structurée</h3>
+            <p class="product-card__detail">Laine bouclée dorée · Taille 36–46</p>
+            <p class="product-card__price">4 800 €</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card product-card--large" data-index="02">
+        <div class="product-card__img-wrap">
+          <div class="product-card__img product-card__img--2"></div>
+          <div class="product-card__overlay">
+            <button class="product-card__quick-add">Ajouter au Sac</button>
+          </div>
+          <span class="product-card__tag">Édition Limitée</span>
+        </div>
+        <div class="product-card__info">
+          <span class="product-card__num">02</span>
+          <div>
+            <h3 class="product-card__name">Robe Couture Bar Revisitée</h3>
+            <p class="product-card__detail">Soie duchesse noire · Sur mesure</p>
+            <p class="product-card__price">12 500 €</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-index="03">
+        <div class="product-card__img-wrap">
+          <div class="product-card__img product-card__img--3"></div>
+          <div class="product-card__overlay">
+            <button class="product-card__quick-add">Ajouter au Sac</button>
+          </div>
+        </div>
+        <div class="product-card__info">
+          <span class="product-card__num">03</span>
+          <div>
+            <h3 class="product-card__name">Denim Déchiré Brodé</h3>
+            <p class="product-card__detail">Denim premium · Broderies à la main</p>
+            <p class="product-card__price">2 200 €</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-index="04">
+        <div class="product-card__img-wrap">
+          <div class="product-card__img product-card__img--4"></div>
+          <div class="product-card__overlay">
+            <button class="product-card__quick-add">Ajouter au Sac</button>
+          </div>
+        </div>
+        <div class="product-card__info">
+          <span class="product-card__num">04</span>
+          <div>
+            <h3 class="product-card__name">Bottines Python Cloutées</h3>
+            <p class="product-card__detail">Python embossé · Semelle cuir</p>
+            <p class="product-card__price">3 600 €</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card product-card--wide" data-index="05">
+        <div class="product-card__img-wrap">
+          <div class="product-card__img product-card__img--5"></div>
+          <div class="product-card__overlay">
+            <button class="product-card__quick-add">Ajouter au Sac</button>
+          </div>
+          <span class="product-card__tag">Best-seller</span>
+        </div>
+        <div class="product-card__info">
+          <span class="product-card__num">05</span>
+          <div>
+            <h3 class="product-card__name">Manteau Signature Gold Label</h3>
+            <p class="product-card__detail">Cachemire double face · Boutonnage doré</p>
+            <p class="product-card__price">8 900 €</p>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="collection__footer">
+      <a href="#" class="btn btn--outline">Voir toute la collection →</a>
+    </div>
+  </section>
+
+  <!-- EDITORIAL STRIP -->
+  <section class="editorial-strip">
+    <div class="editorial-strip__text">
+      <p class="editorial-strip__quote">"La mode est une armure pour vivre sa vie."</p>
+      <p class="editorial-strip__attr">— Directeur Artistique, Maison Noir</p>
+    </div>
+    <div class="editorial-strip__bar"></div>
+  </section>
+
+  <!-- EDITORIAL -->
+  <section class="editorial" id="editorial">
+    <div class="editorial__header">
+      <p class="section-header__eyebrow">Regard Éditorial</p>
+      <h2 class="section-header__title">REBELLE &amp; SUBLIME</h2>
+    </div>
+    <div class="editorial__layout">
+      <div class="editorial__main">
+        <div class="editorial__img editorial__img--main"></div>
+        <div class="editorial__caption">
+          <span class="editorial__caption-num">I</span>
+          <p>L'équilibre parfait entre la structure parisienne et l'âme rock de Los Angeles.</p>
+        </div>
+      </div>
+      <div class="editorial__side">
+        <div class="editorial__side-top">
+          <div class="editorial__img editorial__img--side1"></div>
+          <div class="editorial__caption editorial__caption--small">
+            <span class="editorial__caption-num">II</span>
+            <p>Couture redéfinie pour l'ère contemporaine.</p>
+          </div>
+        </div>
+        <div class="editorial__pull">
+          <p class="editorial__pull-text">La rébellion<br/>est une forme<br/>de beauté.</p>
+        </div>
+        <div class="editorial__side-bottom">
+          <div class="editorial__img editorial__img--side2"></div>
+          <div class="editorial__caption editorial__caption--small">
+            <span class="editorial__caption-num">III</span>
+            <p>Broderies à la main, 300 heures de travail.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATELIER -->
+  <section class="atelier" id="atelier">
+    <div class="atelier__bg"></div>
+    <div class="atelier__content">
+      <p class="section-header__eyebrow" style="color: var(--gold)">L'Atelier</p>
+      <h2 class="atelier__title">LE SAVOIR-FAIRE<br/>INCARNÉ</h2>
+      <p class="atelier__desc">Chaque pièce naît dans notre atelier parisien du 8e arrondissement. Des mains expertes façonnent l'exception — 48 petits mains, des centaines d'heures, un seul objectif : l'intemporel.</p>
+      <div class="atelier__stats">
+        <div class="atelier__stat">
+          <span class="atelier__stat-num">1947</span>
+          <span class="atelier__stat-label">Fondation</span>
+        </div>
+        <div class="atelier__stat">
+          <span class="atelier__stat-num">48</span>
+          <span class="atelier__stat-label">Petites Mains</span>
+        </div>
+        <div class="atelier__stat">
+          <span class="atelier__stat-num">300+</span>
+          <span class="atelier__stat-label">Heures / Pièce</span>
+        </div>
+        <div class="atelier__stat">
+          <span class="atelier__stat-num">3</span>
+          <span class="atelier__stat-label">Maisons</span>
+        </div>
+      </div>
+      <a href="#" class="btn btn--gold">Visiter l'Atelier</a>
+    </div>
+    <div class="atelier__visual">
+      <div class="atelier__frame atelier__frame--1"></div>
+      <div class="atelier__frame atelier__frame--2"></div>
+      <div class="atelier__frame atelier__frame--3"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about__inner">
+      <p class="section-header__eyebrow">Notre Maison</p>
+      <h2 class="about__title">ENTRE DEUX<br/><em>MONDES</em></h2>
+      <div class="about__body">
+        <p>Maison Noir est née d'une conviction : la couture n'a pas de frontières. Nous puisons dans l'héritage architectural de Paris, la puissance dorée de la rive droite, et l'énergie brute des rues de Los Angeles pour créer quelque chose de profondément nouveau.</p>
+        <p>Chaque collection est une déclaration — pas seulement de style, mais d'identité. Portez ce que vous êtes.</p>
+      </div>
+      <div class="about__images">
+        <div class="about__img about__img--1"></div>
+        <div class="about__img about__img--2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="newsletter__inner">
+      <p class="section-header__eyebrow">Restez Informé</p>
+      <h2 class="newsletter__title">L'ACCÈS EXCLUSIF</h2>
+      <p class="newsletter__sub">Invitations privées, avant-premières, pièces sur-mesure.</p>
+      <form class="newsletter__form" onsubmit="handleNewsletter(event)">
+        <input type="email" class="newsletter__input" placeholder="Votre adresse e-mail" required />
+        <button type="submit" class="btn btn--primary">S'inscrire</button>
+      </form>
+      <p class="newsletter__note">Discrétion absolue. Désabonnement en un clic.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo">MAISON NOIR</div>
+        <p class="footer__tagline">Haute Couture · Paris · Est. 1947</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="#">Femme</a></li>
+            <li><a href="#">Homme</a></li>
+            <li><a href="#">Couture</a></li>
+            <li><a href="#">Accessoires</a></li>
+            <li><a href="#">Parfums</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Maison</h4>
+          <ul>
+            <li><a href="#">Notre Histoire</a></li>
+            <li><a href="#">L'Atelier</a></li>
+            <li><a href="#">Directeur Artistique</a></li>
+            <li><a href="#">Presse</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Sur Mesure</a></li>
+            <li><a href="#">Livraison</a></li>
+            <li><a href="#">Retours</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Maison Noir. Tous droits réservés.</p>
+      <div class="footer__socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="TikTok">TK</a>
+        <a href="#" aria-label="Pinterest">PT</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
