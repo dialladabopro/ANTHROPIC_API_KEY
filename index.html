@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wolf Sport Management</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─── -->
+  <nav class="nav" id="nav">
+    <ul class="nav__links">
+      <li><a href="#agence">Agence</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#athletes">Athlètes</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav__logo">
+      <svg class="wolf-icon-nav" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <use href="#wolf-svg" />
+      </svg>
+    </div>
+  </nav>
+
+  <!-- ─── SVG WOLF SYMBOL (reusable) ─── -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="wolf-svg" viewBox="0 0 200 220">
+      <!-- Left ear -->
+      <polygon points="30,10 10,60 55,45" fill="currentColor"/>
+      <!-- Right ear -->
+      <polygon points="170,10 190,60 145,45" fill="currentColor"/>
+      <!-- Head shape -->
+      <ellipse cx="100" cy="90" rx="70" ry="65" fill="currentColor"/>
+      <!-- Snout -->
+      <ellipse cx="100" cy="130" rx="35" ry="28" fill="currentColor"/>
+      <!-- Inner face highlight -->
+      <ellipse cx="100" cy="85" rx="45" ry="42" fill="var(--gold)"/>
+      <!-- Nose -->
+      <ellipse cx="100" cy="120" rx="14" ry="9" fill="currentColor"/>
+      <!-- Left eye -->
+      <ellipse cx="78" cy="78" rx="9" ry="10" fill="currentColor"/>
+      <ellipse cx="78" cy="78" rx="4" ry="5" fill="var(--gold)"/>
+      <!-- Right eye -->
+      <ellipse cx="122" cy="78" rx="9" ry="10" fill="currentColor"/>
+      <ellipse cx="122" cy="78" rx="4" ry="5" fill="var(--gold)"/>
+      <!-- Fur marks -->
+      <path d="M70,50 Q60,35 50,25 Q65,40 72,55Z" fill="currentColor"/>
+      <path d="M130,50 Q140,35 150,25 Q135,40 128,55Z" fill="currentColor"/>
+      <!-- Chest / bottom -->
+      <path d="M65,155 Q100,185 135,155 Q120,210 100,215 Q80,210 65,155Z" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="top">
+    <div class="hero__left">
+      <p class="hero__eyebrow">Agence de football professionnelle<br>et d'accompagnement des talents</p>
+      <h1 class="hero__title">WOLF<br>SPORT<br>MANAGEMENT</h1>
+      <p class="hero__tagline">Le développement individuel porté<br>par la force du collectif</p>
+      <a href="#agence" class="scroll-indicator">SCROLL ↓</a>
+    </div>
+    <div class="hero__right">
+      <div class="hero__card">
+        <svg class="wolf-hero" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+          <use href="#wolf-svg" style="color:#1a1a1a"/>
+        </svg>
+        <p class="hero__card-name">WOLF</p>
+        <p class="hero__card-sub">SPORT MANAGEMENT</p>
+        <p class="hero__card-tag">Le développement individuel,<br>porté par la force du collectif.</p>
+      </div>
+      <div class="hero__bg-img"></div>
+    </div>
+  </section>
+
+  <!-- ─── AGENCE ─── -->
+  <section class="agence" id="agence">
+    <div class="agence__left">
+      <h2 class="section-title">LA MAISON<br>WOLF SPORT<br>MANAGEMENT</h2>
+    </div>
+    <div class="agence__right">
+      <div class="agence__photo"></div>
+      <p class="agence__text">
+        Depuis 10 ans, Wolf Sport Management croit que chaque talent mérite une scène à sa hauteur.
+        Fondée par des passionnés du ballon rond, l'agence accompagne les joueurs à chaque étape
+        de leur parcours — du premier contrat pro jusqu'au sommet de leur discipline.
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── SERVICES ─── -->
+  <section class="services" id="services">
+    <h2 class="services__heading">SERVICES <span class="line"></span></h2>
+    <div class="services__grid">
+
+      <article class="service-card">
+        <div class="service-card__photo service-card__photo--1"></div>
+        <div class="service-card__body">
+          <svg class="wolf-icon-sm" viewBox="0 0 200 220"><use href="#wolf-svg" style="color:var(--gold)"/></svg>
+          <h3>TRANSFERTS &amp;<br>NÉGOCIATIONS</h3>
+          <p>Nous défendons vos intérêts avec rigueur sur chaque table de négociation en France comme à l'étranger.</p>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-card__photo service-card__photo--2"></div>
+        <div class="service-card__body">
+          <svg class="wolf-icon-sm" viewBox="0 0 200 220"><use href="#wolf-svg" style="color:var(--gold)"/></svg>
+          <h3>GESTION DE<br>CARRIÈRE</h3>
+          <p>Analyse stratégique et conseil personnalisé pour construire une trajectoire cohérente et durable.</p>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-card__photo service-card__photo--3"></div>
+        <div class="service-card__body">
+          <svg class="wolf-icon-sm" viewBox="0 0 200 220"><use href="#wolf-svg" style="color:var(--gold)"/></svg>
+          <h3>IMAGE &amp;<br>PARTENARIATS</h3>
+          <p>Développement de votre marque personnelle, recherche de sponsors et opportunités médiatiques.</p>
+        </div>
+      </article>
+
+    </div>
+    <div class="services__cta">
+      <a href="#faq" class="btn-gold">NOUS CONTACTER</a>
+    </div>
+  </section>
+
+  <!-- ─── GALLERY ─── -->
+  <section class="gallery" id="athletes">
+    <h2 class="gallery__heading">PHOTOS <span class="line"></span></h2>
+    <p class="gallery__sub">Instants phares de Wolf Sport Management<br>sur le terrain avec les acteurs du football</p>
+    <div class="gallery__grid">
+      <div class="gallery__item gallery__item--1"></div>
+      <div class="gallery__item gallery__item--2"></div>
+      <div class="gallery__item gallery__item--3">
+        <div class="gallery__wolf-badge">
+          <svg viewBox="0 0 200 220"><use href="#wolf-svg" style="color:var(--gold)"/></svg>
+        </div>
+      </div>
+      <div class="gallery__item gallery__item--4"></div>
+      <div class="gallery__item gallery__item--5"></div>
+    </div>
+  </section>
+
+  <!-- ─── STATS ─── -->
+  <section class="stats">
+    <div class="stats__item">
+      <span class="stats__number">3</span>
+      <svg class="wolf-icon-sm" viewBox="0 0 200 220"><use href="#wolf-svg" style="color:var(--gold)"/></svg>
+      <span class="stats__label">AGENTS</span>
+    </div>
+    <div class="stats__item">
+      <svg class="wolf-icon-sm" viewBox="0 0 200 220"><use href="#wolf-svg" style="color:var(--gold)"/></svg>
+      <span class="stats__label">CONSEILS<br>SPORTIFS</span>
+    </div>
+    <div class="stats__item">
+      <span class="stats__number">+100</span>
+      <svg class="stats__icon-alt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m9-4a4 4 0 11-8 0 4 4 0 018 0z"/>
+      </svg>
+      <span class="stats__label">RÉFÉRENCES<br>DANS LE MILIEU</span>
+    </div>
+    <div class="stats__item">
+      <svg class="stats__icon-alt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>
+      </svg>
+      <span class="stats__label">SUIVI<br>ADMINISTRATIF</span>
+    </div>
+    <div class="stats__item">
+      <svg class="stats__icon-alt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M15.232 5.232l3.536 3.536M9 11l6-6 3 3-6 6H9v-3z"/>
+      </svg>
+      <span class="stats__label">CONTRAT<br>SIGNÉ</span>
+    </div>
+  </section>
+
+  <!-- ─── FAQ ─── -->
+  <section class="faq" id="faq">
+    <div class="faq__grid">
+
+      <div class="faq__item">
+        <span class="faq__num">01</span>
+        <div>
+          <h4>Qu'est-ce qu'un intermédiaire en football ?</h4>
+          <p>Un professionnel mandaté pour négocier et faciliter les contrats de travail ou de transfert d'un joueur dans le respect des règlementations FIFA et FFF.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <span class="faq__num">03</span>
+        <div>
+          <h4>Quels profils sont accompagnés ?</h4>
+          <p>Wolf Sport Management accompagne tout joueur amateur ou licencié, présentant un potentiel sérieux, désirant atteindre le niveau supérieur ou professionnel.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <span class="faq__num">05</span>
+        <div>
+          <h4>Comment débuter une collaboration ?</h4>
+          <p>Des échanges avec le joueur et son entourage suivi de la signature d'un contrat de représentation conforme à la règlementation en vigueur.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <span class="faq__num">02</span>
+        <div>
+          <h4>Quelles sont les conditions financières ?</h4>
+          <p>Une commission règlementée : rémunération déclarée aux instances compétentes et communiquée au potentiel avant toute signature.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <span class="faq__num">04</span>
+        <div>
+          <h4>Les échanges sont-ils confidentiels ?</h4>
+          <p>Oui. Aucune information concernant le joueur n'est transmise à des tiers sans son accord explicite.</p>
+        </div>
+      </div>
+
+      <div class="faq__item">
+        <span class="faq__num">06</span>
+        <div>
+          <h4>Comment l'agence accompagne-t-elle les joueurs professionnellement ?</h4>
+          <p>L'agence considère l'accompagnement professionnel comme un levier essentiel de la réussite sportive.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer__wolf-bg">
+      <svg viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+        <use href="#wolf-svg" style="color:var(--gold)"/>
+      </svg>
+    </div>
+    <div class="footer__content">
+      <h2 class="footer__title">WOLF SPORT MANAGEMENT</h2>
+      <div class="footer__bottom">
+        <div class="footer__address">
+          <p>123 Rue de la Pros</p>
+          <p>Paris, Arc. L'Forme</p>
+        </div>
+        <div class="footer__contact">
+          <p>Tél : 01 23 45 67 89</p>
+          <p>Email: hello@kickfootballagence.com</p>
+        </div>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
