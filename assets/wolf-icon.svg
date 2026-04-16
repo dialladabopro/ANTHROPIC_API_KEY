@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <g fill="#D4A017">
+    <polygon points="28,15 20,38 38,30" />
+    <polygon points="72,15 80,38 62,30" />
+    <path d="
+      M30,32 C27,27 22,25 21,20 C25,19 30,21 34,25 L38,29 L50,24 L62,29 L66,25
+      C70,21 75,19 79,20 C78,25 73,27 70,32 L72,42 C74,48 75,55 74,63
+      C72,70 67,76 62,79 L60,83 C57,85 54,87 50,87 C46,87 43,85 40,83
+      L38,79 C33,76 28,70 26,63 C25,55 26,48 28,42 Z
+    " />
+    <ellipse cx="50" cy="55" rx="6" ry="9" fill="#B8891A" opacity="0.5"/>
+    <ellipse cx="39" cy="48" rx="5" ry="4" fill="#0a0a0a"/>
+    <ellipse cx="61" cy="48" rx="5" ry="4" fill="#0a0a0a"/>
+    <circle cx="38" cy="47" r="1.5" fill="#D4A017"/>
+    <circle cx="60" cy="47" r="1.5" fill="#D4A017"/>
+    <path d="M47,64 C47,62 53,62 53,64 C53,67 50,70 50,70 C50,70 47,67 47,64Z" fill="#0a0a0a"/>
+    <line x1="50" y1="70" x2="44" y2="74" stroke="#0a0a0a" stroke-width="1.5"/>
+    <line x1="50" y1="70" x2="56" y2="74" stroke="#0a0a0a" stroke-width="1.5"/>
+  </g>
+</svg>
